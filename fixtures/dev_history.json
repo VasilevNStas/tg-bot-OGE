@@ -1,0 +1,102 @@
+{
+  "sources": [
+    {
+      "code": "dev-fixture",
+      "title": "DEV FIXTURE — не источник, только для локальной проверки",
+      "url": "https://example.invalid/dev-fixture",
+      "publisher": "local-dev",
+      "license": "dev-only",
+      "authority": "other",
+      "status": "pending",
+      "notes": "Не использовать в продакшене. Заменить реальными источниками от владельца проекта."
+    }
+  ],
+  "topics": [
+    { "slug": "russia-19-early-20", "title": "Россия в XIX — начале XX века" },
+    { "slug": "wwii", "title": "Великая Отечественная война" },
+    { "slug": "world-history", "title": "Всеобщая история" }
+  ],
+  "facts": [
+    {
+      "code": "dev-1812",
+      "topic": "russia-19-early-20",
+      "type": "event",
+      "title": "Отечественная война (DEV)",
+      "aliases": ["Отечественная война 1812 года", "война 1812 года"],
+      "date_start": 1812,
+      "summary": "DEV FIXTURE: Отечественная война 1812 года — война России против наполеоновской Франции.",
+      "status": "draft",
+      "sources": [{ "source": "dev-fixture", "quote": "DEV FIXTURE" }]
+    },
+    {
+      "code": "dev-1941",
+      "topic": "wwii",
+      "type": "event",
+      "title": "Начало Великой Отечественной войны (DEV)",
+      "aliases": ["Великая Отечественная война", "начало ВОВ"],
+      "date_start": 1941,
+      "summary": "DEV FIXTURE: 22 июня 1941 года — начало Великой Отечественной войны.",
+      "status": "draft",
+      "sources": [{ "source": "dev-fixture", "quote": "DEV FIXTURE" }]
+    },
+    {
+      "code": "dev-1939",
+      "topic": "world-history",
+      "type": "event",
+      "title": "Начало Второй мировой войны (DEV)",
+      "aliases": ["Вторая мировая война", "начало Второй мировой"],
+      "date_start": 1939,
+      "summary": "DEV FIXTURE: 1 сентября 1939 года — начало Второй мировой войны.",
+      "status": "draft",
+      "sources": [{ "source": "dev-fixture", "quote": "DEV FIXTURE" }]
+    },
+    {
+      "code": "dev-smerdy",
+      "topic": "russia-19-early-20",
+      "type": "term",
+      "title": "смерды (DEV)",
+      "custom_question": "Кто такие смерды? Дайте краткий ответ.",
+      "short_answer": "свободные крестьяне-общинники",
+      "aliases": ["свободные крестьяне", "крестьяне-общинники"],
+      "summary": "DEV FIXTURE: смерды — свободные крестьяне-общинники в Древней Руси.",
+      "status": "draft",
+      "sources": [{ "source": "dev-fixture", "quote": "DEV FIXTURE" }]
+    },
+    {
+      "code": "dev-holopy",
+      "topic": "russia-19-early-20",
+      "type": "term",
+      "title": "холопы (DEV)",
+      "custom_question": "Кто такие холопы? Дайте краткий ответ.",
+      "short_answer": "зависимые люди, фактически рабы",
+      "aliases": ["зависимые люди", "рабы"],
+      "summary": "DEV FIXTURE: холопы — категория зависимого населения, близкая к рабам.",
+      "status": "draft",
+      "sources": [{ "source": "dev-fixture", "quote": "DEV FIXTURE" }]
+    },
+    {
+      "code": "dev-esery",
+      "topic": "russia-19-early-20",
+      "type": "term",
+      "title": "эсеры (DEV)",
+      "custom_question": "Кто такие эсеры? Назовите партию.",
+      "short_answer": "социалисты-революционеры",
+      "aliases": ["ПСР", "партия социалистов-революционеров"],
+      "summary": "DEV FIXTURE: эсеры — члены партии социалистов-революционеров.",
+      "status": "draft",
+      "sources": [{ "source": "dev-fixture", "quote": "DEV FIXTURE" }]
+    },
+    {
+      "code": "dev-kadety",
+      "topic": "russia-19-early-20",
+      "type": "term",
+      "title": "кадеты (DEV)",
+      "custom_question": "Кто такие кадеты в начале XX века? Назовите партию.",
+      "short_answer": "конституционные демократы",
+      "aliases": ["конституционно-демократическая партия", "Партия народной свободы"],
+      "summary": "DEV FIXTURE: кадеты — члены конституционно-демократической партии.",
+      "status": "draft",
+      "sources": [{ "source": "dev-fixture", "quote": "DEV FIXTURE" }]
+    }
+  ]
+}
